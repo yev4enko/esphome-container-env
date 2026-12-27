@@ -1,0 +1,1 @@
+alias fsdev='npm run dev & npm start'
