@@ -18,7 +18,7 @@ export function RenderEnvVolumes({ refresher, dockerData , actions }) {
         toggleState: () => setVolumeModal(prev => !prev),
         toggleModal: modalEl => volumeModal ? modalEl.current.showModal() : modalEl.current.close()
     }
-
+    
     async function reloadVolumes(createdName) {
         const success = createdName ? `Volume "${createdName}" created.` : ""
         setMessage(success)

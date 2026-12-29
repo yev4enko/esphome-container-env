@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react"
-import { RenderImagesHeader } from "./ImagesHeader.jsx";
 import { RenderContentTable } from "../../general/table/Table.jsx";
 import { RenderRightNavActions } from "../../general/right-nav-actions/Actions.jsx";
 
+import { emptyMessages } from "../../general/messages/emptyMessages.js"
 
 import { envImageRenderObj } from "../../general/render-objects/renderObj.js";
 

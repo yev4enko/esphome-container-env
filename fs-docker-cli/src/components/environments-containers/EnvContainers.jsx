@@ -1,7 +1,6 @@
 import { useRef, useState } from "react"
 import { RenderContainers } from "./env-containers-components/Containers.jsx"
 import { RenderContainersActions } from "./env-containers-components/ContainersActions.jsx"
-import { RenderContainerActions } from "./env-containers-components/Actions.jsx"
 import { RenderContainersSearch } from "./env-containers-components/ContainersSearch.jsx"
 import { RenderContainerCreationModal } from "./env-containers-components/ContainerCreationModal.jsx"
 
@@ -55,13 +54,10 @@ export function RenderEnvContainers(props) {
 
     return (
         <div className="env-containers-wrapper flex flex-col w-full min-h-0 overflow-hidden">
-            {/* <RenderContainerCreationMenu modalOperation={modalOperation} refresher={props.refresher} ></RenderContainerCreationMenu> */}
             <RenderCreationMenu name="containers" modal={modalOperation.openModal} refresher={() => reloadContainers()} />
             {message && <p role="status">{message}</p>}
             <RenderContainersActions container={props.container} checkbox={checkbox}></RenderContainersActions>
-            {/* <RenderContainersSearch dockerData={props.dockerData} seachOuput={seachOuput}></RenderContainersSearch> */}
             <RenderContainers actions={props.actions} containerAction={containerAction} checkbox={checkbox} dockerData={props.dockerData} refresher={props.refresher} ></RenderContainers>
-            <RenderContainerActions container={props.container} containerAction={containerAction} refresher={props.refresher} ></RenderContainerActions>
             {containerModal && <RenderContainerCreationModal ref={modal} modalOperation={modalOperation} onCreated={reloadContainers} />}
         </div>
     )

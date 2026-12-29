@@ -1,3 +1,4 @@
+//перенести на новый компонент 
 export function RednerActionsErorElement(props) {
     return (
         <div role="alert" className="env-containers-actions-error-el-wrapper z-50 max-w-full fixed top-0 right-0 flex flex-row border-red-700 border-[3px] border-solid bg-black p-[10px]">
